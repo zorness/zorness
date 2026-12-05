@@ -21,6 +21,11 @@ jobs:
         with:
           packages: platform-tools
 
+      - name: Set up Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android
+
       - name: Grant execute permission for gradlew
         run: chmod +x ./gradlew
         working-directory: android
