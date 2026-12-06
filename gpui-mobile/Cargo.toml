@@ -13,7 +13,7 @@
 edition = "2024"
 name = "gpui-mobile"
 version = "0.2.2-android"
-authors = ["frostre1997 <n9043395@gmail.com>"]
+
 build = "build.rs"
 publish = true
 autolib = false
@@ -21,7 +21,7 @@ autobins = false
 autoexamples = false
 autotests = false
 autobenches = false
-description = "Zed's GPU-accelerated UI framework"
+description = "GPU-accelerated UI framework"
 homepage = "https://gpui.rs"
 readme = "README.md"
 keywords = [
@@ -31,7 +31,7 @@ keywords = [
 ]
 categories = ["gui"]
 license = "Apache-2.0"
-repository = "https://github.com/zed-industries/zed"
+repository = "https://github.com/zorness/zorness"
 resolver = "2"
 
 [features]
