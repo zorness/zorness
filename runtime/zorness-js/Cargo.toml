@@ -1,0 +1,8 @@
+[package]
+name = "zorness-js"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# Pure Rust QuickJS engine — no C compiler needed, cross-compiles cleanly
+quickjs-oxide = "0.5.0"

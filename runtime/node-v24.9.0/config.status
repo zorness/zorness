@@ -1,0 +1,3 @@
+#!/bin/sh
+set -x
+exec ./configure --dest-os=android --dest-cpu=arm64 --cross-compiling --with-intl=none --without-node-snapshot --prefix=/root/workspace/zorness/runtime/install-arm64
