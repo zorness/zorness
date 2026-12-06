@@ -1,8 +1,11 @@
-# zorness — DeepSeek Harness Desktop on Android (plan only, no code)
+# zorness — DeepSeek Harness Desktop on Android
 
 Project: **zorness**
+
 Goal: Port DeepSeek Harness desktop (the Electron-hosted `dsh` CLI) to Android.
+
 Status: Planning complete. No code written yet.
+
 Chosen UI approach: **GPUI full rewrite** — rebuild DSH desktop UI natively in Rust/GPUI (original web UI not preserved; rewritten natively, following the zed-industries/zed approach).
 
 ---
@@ -14,7 +17,6 @@ Chosen UI approach: **GPUI full rewrite** — rebuild DSH desktop UI natively in
 | UI approach | **GPUI full rewrite** — native Rust/GPUI UI over ACP; zed-industries/zed |
 | Rendering engine | GPUI (zed-industries); draws own UI via GPU, not a web engine |
 | IPC / transport | **Unix domain socket + ACP protocol** |
-
 | Target devices | **arm64** phones first |
 | Node.js runtime | **Cross-compile Node from source** (Android NDK toolchain) |
 | Distribution channel | **Sideloaded APK** |
