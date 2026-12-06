@@ -1,0 +1,10 @@
+/root/workspace/zorness/target/aarch64-linux-android/release/build/gpui_http_client/82a5ab03160c5586/out/gpui_http_client-82a5ab03160c5586.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/http_client.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/async_body.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github_download.rs
+
+/root/workspace/zorness/target/aarch64-linux-android/release/build/gpui_http_client/82a5ab03160c5586/out/libgpui_http_client-82a5ab03160c5586.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/http_client.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/async_body.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github_download.rs
+
+/root/workspace/zorness/target/aarch64-linux-android/release/build/gpui_http_client/82a5ab03160c5586/out/libgpui_http_client-82a5ab03160c5586.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/http_client.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/async_body.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github_download.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/http_client.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/async_body.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/gpui_http_client-0.2.2/src/github_download.rs:

@@ -1,0 +1,11 @@
+/root/workspace/zorness/target/aarch64-linux-android/release/build/futures-lite/144327abd5754637/out/futures_lite-144327abd5754637.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs
+
+/root/workspace/zorness/target/aarch64-linux-android/release/build/futures-lite/144327abd5754637/out/libfutures_lite-144327abd5754637.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs
+
+/root/workspace/zorness/target/aarch64-linux-android/release/build/futures-lite/144327abd5754637/out/libfutures_lite-144327abd5754637.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/future.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/prelude.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/stream.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/futures-lite-2.7.0/src/io.rs:

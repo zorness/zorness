@@ -1,0 +1,14 @@
+[package]
+name = "gpui-app"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "zorness"
+path = "src/main.rs"
+
+[dependencies]
+gpui = "0.2.2"
+gpui-mobile = "0.1.0"
+gpui-ui = { path = "../gpui-ui" }
+anyhow = "1"

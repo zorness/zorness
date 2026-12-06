@@ -1,0 +1,12 @@
+/root/workspace/zorness/target/aarch64-linux-android/release/build/xattr/f4ab1ffd628804cb/out/xattr-f4ab1ffd628804cb.d: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/error.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/mod.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/util.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/mod.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/linux.rs
+
+/root/workspace/zorness/target/aarch64-linux-android/release/build/xattr/f4ab1ffd628804cb/out/libxattr-f4ab1ffd628804cb.rlib: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/error.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/mod.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/util.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/mod.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/linux.rs
+
+/root/workspace/zorness/target/aarch64-linux-android/release/build/xattr/f4ab1ffd628804cb/out/libxattr-f4ab1ffd628804cb.rmeta: /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/lib.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/error.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/mod.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/util.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/mod.rs /root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/linux.rs
+
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/lib.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/error.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/mod.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/util.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/mod.rs:
+/root/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/xattr-0.2.3/src/sys/linux_macos/linux.rs:
