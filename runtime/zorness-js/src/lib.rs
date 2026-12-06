@@ -1,4 +1,4 @@
-use quickjs_oxide::engine::api::core::{Js, Runtime};
+use quickjs_oxide::engine::api::core::Runtime;
 
 pub struct JsEngine {
     runtime: Runtime,
@@ -11,8 +11,8 @@ impl JsEngine {
     }
 
     pub fn eval(&mut self, source: &str) -> Result<String, Box<dyn std::error::Error>> {
-        let mut context = self.runtime.new_context()?;
+        let context = self.runtime.new_context()?;
         let result = context.eval(source)?;
-        Ok(result.to_string())
+        Ok(self.runtime.print_value(&result)?)
     }
 }
